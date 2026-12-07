@@ -1,0 +1,96 @@
+cff-version: 1.2.0
+message: "If you use CSVStorm, please cite the paper below."
+title: "CSVStorm: A Benchmark for Robust and Agentic CSV Loading"
+type: dataset
+abstract: >-
+  CSVStorm evaluates CSV ingestion systems on syntactic irregularities,
+  semantic irregularities, and combinations of both. It contains one
+  unpolluted source file and 68 polluted variants, each with dialect
+  metadata and one or more accepted ground-truth tables.
+authors:
+  - given-names: Luisa
+    family-names: Neubauer
+    affiliation: University of Technology Nuremberg
+  - given-names: Robin
+    family-names: Sternberg
+    affiliation: University of Technology Nuremberg
+  - given-names: Jan
+    family-names: Kossmann
+    affiliation: Snowflake
+  - given-names: Mihail
+    family-names: Stoian
+    affiliation: University of Technology Nuremberg
+  - given-names: Andreas
+    family-names: Zimmerer
+    affiliation: University of Technology Nuremberg
+  - given-names: Dominik
+    family-names: Horn
+    affiliation: Amazon Web Services
+  - given-names: Pascal
+    family-names: Pfeil
+    affiliation: Amazon Web Services
+  - given-names: Varun
+    family-names: Pandey
+    affiliation: University of Technology Nuremberg
+  - given-names: Johannes
+    family-names: Thürauf
+    affiliation: University of Technology Nuremberg
+  - given-names: Alexander
+    name-particle: van
+    family-names: Renen
+    affiliation: University of Technology Nuremberg
+  - given-names: Andreas
+    family-names: Kipf
+    affiliation: University of Technology Nuremberg
+repository-code: "https://github.com/utndatasystems/csvstorm"
+url: "https://huggingface.co/datasets/csvstorm/csvstorm"
+license: MIT
+keywords:
+  - csv
+  - benchmark
+  - dataset
+  - data loading
+  - csv parsing
+  - agentic parsing
+preferred-citation:
+  type: conference-paper
+  title: "Agentic Parsing: Reading CSV Files the Way Humans Do"
+  authors:
+    - given-names: Luisa
+      family-names: Neubauer
+      affiliation: University of Technology Nuremberg
+    - given-names: Robin
+      family-names: Sternberg
+      affiliation: University of Technology Nuremberg
+    - given-names: Jan
+      family-names: Kossmann
+      affiliation: Snowflake
+    - given-names: Mihail
+      family-names: Stoian
+      affiliation: University of Technology Nuremberg
+    - given-names: Andreas
+      family-names: Zimmerer
+      affiliation: University of Technology Nuremberg
+    - given-names: Dominik
+      family-names: Horn
+      affiliation: Amazon Web Services
+    - given-names: Pascal
+      family-names: Pfeil
+      affiliation: Amazon Web Services
+    - given-names: Varun
+      family-names: Pandey
+      affiliation: University of Technology Nuremberg
+    - given-names: Johannes
+      family-names: Thürauf
+      affiliation: University of Technology Nuremberg
+    - given-names: Alexander
+      name-particle: van
+      family-names: Renen
+      affiliation: University of Technology Nuremberg
+    - given-names: Andreas
+      family-names: Kipf
+      affiliation: University of Technology Nuremberg
+  collection-title: "Conference on Innovative Data Systems Research (CIDR)"
+  conference:
+    name: "Conference on Innovative Data Systems Research (CIDR)"
+  year: 2027
