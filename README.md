@@ -106,17 +106,21 @@ generate CSVStorm are in
 
 ## Citation
 
+
 If you use CSVStorm, please cite:
 
 ```bibtex
 @inproceedings{neubauer_agentic_parsing_2027,
-  title     = {Agentic Parsing: Reading {CSV} Files the Way Humans Do},
   author    = {Neubauer, Luisa and Sternberg, Robin and Kossmann, Jan and
                Stoian, Mihail and Zimmerer, Andreas and Horn, Dominik and
                Pfeil, Pascal and Pandey, Varun and Th{\"u}rauf, Johannes and
                van Renen, Alexander and Kipf, Andreas},
-  booktitle = {Conference on Innovative Data Systems Research (CIDR)},
-  year      = {2027}
+  title     = {Agentic Parsing: Reading {CSV} Files the Way Humans Do},
+  booktitle = {Proceedings of the 17th Conference on Innovative
+               Data Systems Research (CIDR)},
+  year      = {2027},
+  address   = {Amsterdam, The Netherlands},
+  publisher = {www.cidrdb.org}
 }
 ```
 
